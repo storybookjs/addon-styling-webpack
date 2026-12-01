@@ -1,5 +1,11 @@
 # @storybook/addon-styling-webpack
 
+## 3.0.4
+
+### Patch Changes
+
+- [#43](https://github.com/storybookjs/addon-styling-webpack/pull/43) [`c904586`](https://github.com/storybookjs/addon-styling-webpack/commit/c904586b75ff84df0dbf92bc973954ca0cc8f38d) Thanks [@valentinpalkovic](https://github.com/valentinpalkovic)! - Allow Storybook 11.1 prereleases in the `storybook` peer dependency range.
+
 ## 3.0.3
 
 ### Patch Changes
